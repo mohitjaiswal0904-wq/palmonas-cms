@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 267" fill="none">
+  <rect width="640" height="267" fill="#2a2420"/>
+  <rect x="0" y="0" width="640" height="267" fill="url(#festive)"/>
+  <ellipse cx="320" cy="168" rx="150" ry="28" fill="#1c1714" opacity="0.35"/>
+  <path d="M250 148c28-46 112-46 140 0" stroke="#e7d3a1" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="320" cy="156" r="14" fill="#f3ead8"/>
+  <circle cx="320" cy="156" r="6" fill="#c4a574"/>
+  <defs>
+    <linearGradient id="festive" x1="40" y1="20" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6b4b32"/>
+      <stop offset="1" stop-color="#241c17"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f3efe8;
+  --ink: #1c1915;
+  --sidebar: #241f1b;
+  --brass: #8d6a3f;
+  --line: #e4ddd2;
+  --card: #fffcf8;
+  --muted: #6f675e;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-ink: var(--ink);
+  --color-sidebar: var(--sidebar);
+  --color-brass: var(--brass);
+  --color-line: var(--line);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-fraunces);
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  font: inherit;
+}
